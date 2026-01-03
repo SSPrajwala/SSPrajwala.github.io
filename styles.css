@@ -1,0 +1,30 @@
+
+        .header{
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            background-color: lightpink;
+            color: white;
+        }
+        .footer{
+            background-color: teal;
+            color:silver;
+        }
+        body{
+            margin:0px;
+        }
+        .container{
+            margin: 0px;
+        
+        }
+        *{
+            margin:0px;
+        }
+
+        .menu{
+            display: flex;
+
+        }
+        .menu li{
+            list-style: circle;
+        }
