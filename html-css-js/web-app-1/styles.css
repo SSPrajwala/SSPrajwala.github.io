@@ -1,0 +1,20 @@
+.login-btn{
+    background-color: lightskyblue;
+    color: darkblue;
+    border-color: lightskyblue;
+    border-radius: 9px;
+    border: none
+}
+.createaccount-btn{
+    background-color: darkolivegreen;
+    color: aliceblue;
+    border-color: darkolivegreen;
+    border-radius: 9px;
+    border: none
+}
+.label1{
+    color: rgba(148, 12, 227, 0.9);
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: 900;
+}

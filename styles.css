@@ -1,10 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        .header{
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    background-color: rgb(248, 201, 33);
+    color: brown;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu li {
+    list-style: none;
+    margin-left: 20px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: brown;
+    font-weight: bold;
+}
+
+/* HOME */
+.home {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+}
+
+.home-img img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* SECTION */
+.section-title {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* SERVICES */
+.services-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: beige;
+    padding: 20px;
+}
+
+.box {
+    width: 300px;
+    padding: 15px;
+    border: 3px solid rgb(189, 232, 17);
+    background-color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.box:hover {
+    background-color: yellow;
+}
+
+/* PROJECTS */
+.projects-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(189, 244, 25);
+    padding: 20px;
+}
+
+.rbox {
+    width: 300px;
+    padding: 20px;
+    border: 3px solid white;
+    background-color: white;
+    text-align: center;
+}
+
+/* SKILLS */
+.skills-list {
+    text-align: center;
+    list-style: none;
+    padding: 20px;
+}
+
+.skills-list li {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+    padding: 30px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: teal;
+    color: silver;
+    text-align: center;
+    padding: 10px;
+}
+
+/* SKILLS BOX STYLE */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.skill-box {
+    padding: 15px 25px;
+    background-color: rgb(248, 201, 33);
+    color: brown;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+.skill-box:hover {
+    background-color: brown;
+    color: white;
+    transform: scale(1.05);
+}
+
+       /* .header{
             padding: 18px;
             display: flex;
             justify-content: space-between;
             background-color: rgb(248, 201, 33);
-            color: white;
+            color: brown;
         }
         .footer{
             background-color: teal;
@@ -32,5 +174,26 @@
 
         .menu li a{
             text-decoration: none;
-            color: white;
+            color: brown;
         }
+        .box{
+            border-style: dotted;
+            margin: 10px;
+            width: 300px;
+            padding: 15px;
+            border: 3px rgb(189, 232, 17) solid;
+            background-color: white;
+            transition: ease-out;
+
+        }
+        .rbox{
+            border-style: dotted;
+            margin: 10px;
+            width:300px;
+            padding: 20px;
+            border: 3px white solid;
+            
+        }
+        .box:hover{
+            background-color: yellow;
+        }*/

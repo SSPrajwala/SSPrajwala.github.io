@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 500px;
+            background-color: aqua;
+
+        }
+        .box{
+            width: 300px;
+            background-color: yellow;
+            border: 1px solid red;
+            margin: 5px;
+            padding: 5px;
+        }
+        .box:hover{
+            background-color: pink;
+            transition: background-color .5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box
+            <h2>Login Here...</h2>
+        <p><input type="password"></p>
+        <p><input type="text"></p>
+        <p><button>LogIn</button></p>
+        </div>
+        
+        <!-- <div class="box">Box</div>
+        <div class="box">Box</div> -->
+
+    </div>
+</body>
+</html>
