@@ -18,3 +18,22 @@
     font-style: italic;
     font-weight: 900;
 }
+
+.submit{
+    background-color: chartreuse;
+    color: red ;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 9px;
+    border: none;
+    border-color: chartreuse;
+    padding: 9px;
+}
+.almem{
+    background-color: cadetblue;
+    color: cornsilk;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 9px;
+    border: none;
+    border-color: cadetblue;
+    padding: 9px;
+}
