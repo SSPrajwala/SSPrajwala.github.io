@@ -3,7 +3,7 @@
             padding: 18px;
             display: flex;
             justify-content: space-between;
-            background-color: lightpink;
+            background-color: rgb(248, 201, 33);
             color: white;
         }
         .footer{
@@ -26,5 +26,11 @@
 
         }
         .menu li{
-            list-style: circle;
+            list-style: none;
+            margin: 15px;
+        }
+
+        .menu li a{
+            text-decoration: none;
+            color: white;
         }
