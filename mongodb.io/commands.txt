@@ -1,0 +1,25 @@
+mongosh
+
+use kitsw
+
+db.employees.insertOne()
+
+db.employees.insertMany()
+
+db.employees.drop()
+
+db.dropdataBase("kitsw")
+
+db.employees.findOne({filter},{display})
+
+db.employees.limit()
+
+db.employees.skip(number)
+
+db.employees.sort()
+
+$ comparision operators  ---------  $gt,$lt,$gte,$lte,$ne,$eq
+
+$ logical operators ----------------$or,$nor,$and
+
+db.employees.updateOne({},{$set:{}})

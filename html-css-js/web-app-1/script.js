@@ -42,7 +42,7 @@ function showRegistrationForm(){
             <p><button class ="submit" onclick="addUser()">SUBMIT</button></p>
             <hr>
             <p><button class ="almem" onclick="showLoginForm()">Already a member?</button></p>
-            
+            <p>Already a member?<a href="#">Login here</a></p>
         </div><h6><p><label id="lblMessage2" class="label1"></label></p></h6>`
     root.innerHTML = str
 }
